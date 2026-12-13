@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دعوة زفاف عبد الملك ورشا</title>
+  <!-- معاينة اللينك في واتساب: عدّل السطرين دول بإيدك (واتساب مش بيشغّل الجافاسكربت) -->
+  <meta property="og:title" content="دعوة زفاف عبد الملك ورشا">
+  <meta property="og:description" content="الجمعة ١٨ ديسمبر ٢٠٢٦، من ٧ مساءً — قاعة جاردينيا، بنها. بحضوركم تكتمل أفراحنا">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ebe4d6">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%235f6d55' stroke-width='2'%3E%3Ccircle cx='9' cy='13' r='6'/%3E%3Ccircle cx='15' cy='13' r='6'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Rakkas&family=Reem+Kufi:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600;700&family=Italiana&display=swap">
+  <style>
+    /* VOICE   joyful but quiet: ivory card stock, charcoal ink, a breath of eucalyptus green
+       IDEA    a garden arch: the guest opens two arched doors and steps into the invitation
+       PICTURE arched doorway with a monogram on the seam; inside, an arch-topped card framed by
+               concentric lines, line-drawn leaves and flowers, the couple's names around two rings
+       COLOUR  warm linen field, ivory paper, charcoal ink, sage accent (one palette for every guest)
+       TYPE    Rakkas for names and blessings, Reem Kufi for labels/figures/buttons,
+               Noto Naskh Arabic for text, Italiana for English
+       LAYOUT  one column (max 520px) centred on the linen field; on phones it fills the width */
+    :root {
+      color-scheme: light;
+      --ground: #ebe4d6;
+      --paper: #fffcf6;
+      --ink: #26221d;
+      --soft: #6e665b;
+      --line: rgba(38, 34, 29, .22);
+      --sage: #5f6d55;
+      --sage-d: #48543f;
+      --tint: #f1f2ea;
+      --leaf: rgba(95, 109, 85, .14);
+      --door: min(68vw, 300px)
+    }
+
+    * {
+      box-sizing: border-box;
+      min-width: 0
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--ground);
+      background-image: radial-gradient(rgba(38, 34, 29, .06) 1px, transparent 1.3px);
+      background-size: 7px 7px;
+      color: var(--ink);
+      font: 18px/1.9 'Noto Naskh Arabic', Amiri, 'Times New Roman', serif;
+      overflow-x: clip
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100%
+    }
+
+    svg {
+      fill: currentColor
+    }
+
+    .art {
+      fill: var(--leaf);
+      stroke: currentColor;
+      stroke-width: 1;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    /* ---------- gate: the arched doors ---------- */
+    .gate {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 24px 16px;
+      background: inherit;
+      background-color: var(--ground);
+      cursor: pointer;
+      transition: opacity .7s ease
+    }
+
+    .gate.out {
+      opacity: 0;
+      pointer-events: none
+    }
+
+    .g-kicker,
+    .g-names,
+    .g-hint,
+    .to {
+      margin: 0;
+      text-align: center;
+      transition: opacity .45s
+    }
+
+    .gate.open .g-kicker,
+    .gate.open .g-names,
+    .gate.open .g-hint,
+    .gate.open .to {
+      opacity: 0
+    }
+
+    .to {
+      font: 500 17px 'Reem Kufi', sans-serif;
+      color: var(--sage-d)
+    }
+
+    .g-kicker {
+      font: 500 16px 'Reem Kufi', sans-serif;
+      word-spacing: .3em;
+      color: var(--soft)
+    }
+
+    .g-names {
+      font: clamp(34px, 10vw, 44px)/1.3 Rakkas, serif;
+      color: var(--ink)
+    }
+
+    .g-hint {
+      margin-top: -6px;
+      font: 500 15px 'Reem Kufi', sans-serif;
+      color: var(--sage);
+      animation: breathe 1.8s ease-in-out infinite
+    }
+
+    @keyframes breathe {
+      50% {
+        opacity: .45
+      }
+    }
+
+    .doorbtn {
+      position: relative;
+      width: var(--door);
+      height: calc(var(--door) * 1.36);
+      margin: 18px 0 4px;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: pointer
+    }
+
+    .doorbtn:focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 26px
+    }
+
+    .doorbtn>span {
+      position: absolute;
+      display: block
+    }
+
+    .frame {
+      inset: -9px -9px 0;
+      border: 1px solid var(--line);
+      border-bottom: 0;
+      border-radius: calc(var(--door) / 2 + 9px) calc(var(--door) / 2 + 9px) 0 0
+    }
+
+    .frame.f2 {
+      inset: -17px -17px 0;
+      border-radius: calc(var(--door) / 2 + 17px) calc(var(--door) / 2 + 17px) 0 0
+    }
+
+    .sill {
+      left: -30px;
+      right: -30px;
+      bottom: -1px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--ink) 18%, var(--ink) 82%, transparent)
+    }
+
+    .doorway {
+      inset: 0;
+      overflow: hidden;
+      border-radius: calc(var(--door) / 2) calc(var(--door) / 2) 0 0;
+      background: radial-gradient(circle at 50% 62%, #fffaf0 0, #f6ecd9 40%, #e6d9c0 100%);
+      perspective: 1000px
+    }
+
+    .glow {
+      position: absolute;
+      left: 50%;
+      top: 58%;
+      width: 46%;
+      color: var(--sage);
+      transform: translate(-50%, -50%)
+    }
+
+    .door {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: linear-gradient(180deg, #fffdf8, #f6f0e4);
+      box-shadow: inset 0 0 0 1px var(--line);
+      transition: transform 1.25s cubic-bezier(.55, .05, .25, 1)
+    }
+
+    .door::before {
+      content: "";
+      position: absolute;
+      top: 14px;
+      bottom: 14px;
+      border: 1px solid var(--line)
+    }
+
+    .door::after {
+      content: "";
+      position: absolute;
+      top: 56%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage)
+    }
+
+    .door.dl {
+      left: 0;
+      transform-origin: left center;
+      border-top-left-radius: calc(var(--door) / 2)
+    }
+
+    .door.dl::before {
+      left: 14px;
+      right: 10px;
+      border-top-left-radius: calc(var(--door) / 2 - 14px)
+    }
+
+    .door.dl::after {
+      right: 18px
+    }
+
+    .door.dr {
+      right: 0;
+      transform-origin: right center;
+      border-top-right-radius: calc(var(--door) / 2)
+    }
+
+    .door.dr::before {
+      right: 14px;
+      left: 10px;
+      border-top-right-radius: calc(var(--door) / 2 - 14px)
+    }
+
+    .door.dr::after {
+      left: 18px
+    }
+
+    .gate.open .door.dl {
+      transform: rotateY(-108deg)
+    }
+
+    .gate.open .door.dr {
+      transform: rotateY(108deg)
+    }
+
+    .mono {
+      left: 50%;
+      top: 44%;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      width: clamp(66px, 19vw, 80px);
+      height: clamp(66px, 19vw, 80px);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      background: var(--paper);
+      box-shadow: 0 0 0 1px var(--line), 0 0 0 5px var(--paper), 0 0 0 6px var(--sage), 0 8px 18px rgba(38, 34, 29, .18);
+      padding-top: .7em;
+      font: clamp(22px, 6.4vw, 28px)/1 Rakkas, serif;
+      color: var(--ink);
+      transition: opacity .35s, transform .35s
+    }
+
+    .gate.open .mono {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(.4)
+    }
+
+    .g-sprig {
+      position: absolute;
+      width: 150px;
+      color: var(--sage);
+      opacity: .55;
+      pointer-events: none
+    }
+
+    .g-sprig.s1 {
+      top: 14px;
+      right: -12px;
+      transform: rotate(150deg)
+    }
+
+    .g-sprig.s2 {
+      bottom: 14px;
+      left: -12px;
+      transform: rotate(-30deg)
+    }
+
+    /* ---------- card ---------- */
+    .wrap {
+      padding: 28px 14px 52px
+    }
+
+    .card {
+      position: relative;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: clamp(84px, 20vw, 112px) clamp(26px, 7vw, 52px) 118px;
+      background: var(--paper);
+      border-radius: 50% 50% 16px 16px / 230px 230px 16px 16px;
+      text-align: center;
+      box-shadow: 0 1px 0 rgba(38, 34, 29, .06), 0 22px 50px -18px rgba(38, 34, 29, .35)
+    }
+
+    .card::before,
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 11px;
+      border: 1px solid var(--line);
+      border-radius: 50% 50% 9px 9px / 220px 220px 9px 9px;
+      pointer-events: none
+    }
+
+    .card::after {
+      inset: 18px;
+      border-color: rgba(95, 109, 85, .35);
+      border-radius: 50% 50% 6px 6px / 213px 213px 6px 6px
+    }
+
+    .laurel {
+      display: block;
+      width: 128px;
+      height: 68px;
+      margin: 0 auto 6px;
+      color: var(--sage)
+    }
+
+    .kicker {
+      margin: 0;
+      font: 500 16px 'Reem Kufi', sans-serif;
+      word-spacing: .3em;
+      color: var(--soft)
+    }
+
+    .dua {
+      margin: 4px auto 0;
+      max-width: 16em;
+      font: clamp(22px, 6vw, 27px)/1.65 Rakkas, serif;
+      color: var(--sage-d);
+      text-wrap: balance
+    }
+
+    .families {
+      margin: 22px 0 0;
+      font: 600 clamp(20px, 5.4vw, 23px)/1.6 'Noto Naskh Arabic', serif;
+      text-wrap: balance
+    }
+
+    .lead {
+      margin: 14px 0 0;
+      font-size: 18px;
+      color: var(--soft)
+    }
+
+    .hosts {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0 0;
+      padding: 14px 4px;
+      border-block: 1px solid var(--line)
+    }
+
+    .hosts small {
+      display: block;
+      font: 500 13px/1.6 'Reem Kufi', sans-serif;
+      color: var(--sage)
+    }
+
+    .hosts b {
+      display: block;
+      font: 600 17px/1.55 'Noto Naskh Arabic', serif;
+      text-wrap: balance
+    }
+
+    .hosts .and {
+      font: 22px Rakkas, serif;
+      color: var(--soft)
+    }
+
+    .couple {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 0
+    }
+
+    .name {
+      margin: 0;
+      font: clamp(36px, 10.5vw, 58px)/1.35 Rakkas, serif;
+      color: var(--ink);
+      text-wrap: balance
+    }
+
+    .rings {
+      width: clamp(46px, 12vw, 62px);
+      height: clamp(46px, 12vw, 62px);
+      color: var(--sage)
+    }
+
+    .en {
+      margin: 6px 0 0;
+      direction: ltr;
+      font: 18px/1.6 Italiana, Georgia, serif;
+      letter-spacing: .2em;
+      color: var(--soft)
+    }
+
+    .will {
+      margin: 12px 0 0;
+      font: 21px/1.6 Rakkas, serif;
+      color: var(--sage-d)
+    }
+
+    .divider {
+      display: block;
+      width: min(250px, 80%);
+      height: 38px;
+      margin: 30px auto;
+      color: var(--sage)
+    }
+
+    /* ---------- date & place ---------- */
+    .ev+.ev {
+      margin-top: 30px;
+      padding-top: 26px;
+      border-top: 1px dashed var(--line)
+    }
+
+    .ev-title {
+      margin: 0 0 10px;
+      font: 26px/1.4 Rakkas, serif
+    }
+
+    .dt {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 14px;
+      max-width: 340px;
+      margin: 0 auto
+    }
+
+    .dt span {
+      padding: 6px 0;
+      border-block: 1px solid var(--ink);
+      font: 500 16px/1.5 'Reem Kufi', sans-serif;
+      white-space: nowrap
+    }
+
+    .dt b {
+      font: 500 58px/1 'Reem Kufi', sans-serif;
+      color: var(--sage-d)
+    }
+
+    .time {
+      margin: 14px 0 0;
+      font: 500 17px/1.6 'Reem Kufi', sans-serif;
+      color: var(--ink)
+    }
+
+    .place {
+      margin: 18px 0 0;
+      font: 30px/1.4 Rakkas, serif
+    }
+
+    .addr {
+      margin: 0;
+      font-size: 17px;
+      color: var(--soft)
+    }
+
+    .ev-act {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px
+    }
+
+    /* ---------- countdown ---------- */
+    .c-label {
+      margin: 32px 0 0;
+      font: 500 15px 'Reem Kufi', sans-serif;
+      word-spacing: .2em;
+      color: var(--soft)
+    }
+
+    .count {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      max-width: 360px;
+      margin: 10px auto 0
+    }
+
+    .count div {
+      padding: 10px 2px 6px;
+      background: var(--tint);
+      border-radius: 14px;
+      box-shadow: inset 0 0 0 1px rgba(95, 109, 85, .25)
+    }
+
+    .count b {
+      display: block;
+      font: 500 clamp(24px, 7vw, 32px)/1.15 'Reem Kufi', sans-serif;
+      color: var(--sage-d)
+    }
+
+    .count span {
+      font: 13px 'Reem Kufi', sans-serif;
+      color: var(--soft)
+    }
+
+    .count-msg {
+      margin: 28px 0 0;
+      font: 23px/1.7 Rakkas, serif;
+      color: var(--sage-d);
+      text-wrap: balance
+    }
+
+    /* ---------- actions ---------- */
+    .actions {
+      display: grid;
+      gap: 10px;
+      max-width: 380px;
+      margin: 28px auto 0
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 8px 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--paper);
+      color: var(--ink);
+      font: 500 15px/1.3 'Reem Kufi', sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background .15s, transform .15s;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    .btn:hover {
+      background: var(--tint)
+    }
+
+    .btn:active {
+      transform: scale(.97)
+    }
+
+    .btn svg {
+      width: 19px;
+      height: 19px;
+      flex: none;
+      color: var(--sage)
+    }
+
+    .primary {
+      min-height: 54px;
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+      font-size: 17px
+    }
+
+    .primary:hover {
+      background: #3a352e
+    }
+
+    .primary svg {
+      color: #c9d3bd
+    }
+
+    .btn:focus-visible,
+    .stepper button:focus-visible,
+    .link:focus-visible,
+    .ics:focus-visible,
+    input:focus-visible,
+    .music:focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 2px
+    }
+
+    .ics {
+      font: 13px 'Reem Kufi', sans-serif;
+      color: var(--soft);
+      text-underline-offset: 3px
+    }
+
+    .rsvp {
+      display: grid;
+      gap: 10px;
+      padding: 16px;
+      background: var(--tint);
+      border-radius: 18px;
+      text-align: start
+    }
+
+    .rsvp label,
+    .step span {
+      font: 500 15px 'Reem Kufi', sans-serif
+    }
+
+    input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px 'Noto Naskh Arabic', serif
+    }
+
+    input.err {
+      border-color: #b3261e;
+      box-shadow: 0 0 0 1px #b3261e
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    .stepper button {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--paper);
+      color: var(--sage-d);
+      font: 500 22px/1 'Reem Kufi', sans-serif;
+      cursor: pointer
+    }
+
+    .stepper output {
+      min-width: 2ch;
+      text-align: center;
+      font: 500 20px 'Reem Kufi', sans-serif
+    }
+
+    .thanks {
+      padding: 14px;
+      border: 1px dashed rgba(95, 109, 85, .5);
+      border-radius: 18px
+    }
+
+    .thanks p {
+      margin: 0;
+      font: 22px/1.6 Rakkas, serif;
+      color: var(--sage-d)
+    }
+
+    .link {
+      min-height: 44px;
+      padding: 0 10px;
+      border: 0;
+      background: none;
+      color: var(--soft);
+      font: 14px 'Reem Kufi', sans-serif;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer
+    }
+
+    /* ---------- closing ---------- */
+    .closing {
+      margin: 0;
+      font: clamp(28px, 8vw, 36px)/1.5 Rakkas, serif;
+      color: var(--ink)
+    }
+
+    .closing-en {
+      margin: 2px 0 0;
+      direction: ltr;
+      font: 17px Italiana, Georgia, serif;
+      letter-spacing: .08em;
+      color: var(--soft)
+    }
+
+    .sign {
+      margin: 12px 0 0;
+      font: 500 17px 'Reem Kufi', sans-serif;
+      color: var(--sage-d)
+    }
+
+    .gift {
+      margin: 0 auto;
+      max-width: 26em;
+      padding: 20px 18px 18px;
+      border-radius: 18px;
+      background: var(--tint)
+    }
+
+    .gift-h {
+      margin: 0 0 8px;
+      font: 500 15px 'Reem Kufi', sans-serif;
+      color: var(--sage-d)
+    }
+
+    .gift-t {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.95
+    }
+
+    .gift-from {
+      margin: 12px 0 0;
+      font: 21px Rakkas, serif;
+      color: var(--sage-d)
+    }
+
+    .corner {
+      position: absolute;
+      bottom: 26px;
+      width: clamp(104px, 30vw, 150px);
+      height: auto;
+      color: var(--sage);
+      pointer-events: none
+    }
+
+    .corner.k1 {
+      left: 24px
+    }
+
+    .corner.k2 {
+      right: 24px;
+      transform: scaleX(-1)
+    }
+
+    .bloom {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      width: 34px;
+      height: 34px;
+      transform: translateX(-50%);
+      color: var(--ink)
+    }
+
+    /* ---------- music & effects ---------- */
+    .music {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 20;
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--paper);
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(38, 34, 29, .3)
+    }
+
+    .music svg {
+      width: 22px;
+      height: 22px
+    }
+
+    .music:not(.on) {
+      opacity: .8
+    }
+
+    .music:not(.on)::after {
+      content: "";
+      position: absolute;
+      width: 28px;
+      height: 1.5px;
+      background: currentColor;
+      transform: rotate(-45deg)
+    }
+
+    .fx {
+      position: fixed;
+      top: -24px;
+      z-index: 30;
+      width: 18px;
+      height: 18px;
+      color: var(--sage);
+      pointer-events: none;
+      animation: fall 2.4s ease-in both
+    }
+
+    .fx svg {
+      display: block;
+      width: 100%;
+      height: 100%
+    }
+
+    @keyframes fall {
+      from {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1
+      }
+
+      to {
+        transform: translate(var(--dx), 70vh) rotate(var(--r));
+        opacity: 0
+      }
+    }
+
+    body.anim .rv {
+      opacity: 0;
+      transform: translateY(14px)
+    }
+
+    body.anim.in .rv {
+      animation: rise .8s cubic-bezier(.2, .7, .25, 1) both;
+      animation-delay: calc(var(--i, 0) * 90ms)
+    }
+
+    @keyframes rise {
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    @media(max-width:400px) {
+      .wrap {
+        padding: 18px 10px 40px
+      }
+
+      .card {
+        border-radius: 50% 50% 14px 14px / 190px 190px 14px 14px
+      }
+
+      .card::before {
+        border-radius: 50% 50% 8px 8px / 180px 180px 8px 8px
+      }
+
+      .card::after {
+        border-radius: 50% 50% 6px 6px / 173px 173px 6px 6px
+      }
+
+      .hosts b {
+        font-size: 15.5px
+      }
+
+      .dt b {
+        font-size: 50px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important
+      }
+
+      body.anim .rv {
+        opacity: 1;
+        transform: none
+      }
+    }
+  </style>
+</head>
+
+<body class="locked">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="lf" d="M0 0C3-5 10-6 16-1C10 4 3 4 0 0Z" />
+      <g id="sprigG">
+        <path d="M6 38Q70 36 134 8" fill="none" />
+        <use href="#lf" transform="translate(21.4 37.1) rotate(33) scale(1.01)" />
+        <use href="#lf" transform="translate(34.2 35.9) rotate(-45) scale(0.97)" />
+        <use href="#lf" transform="translate(49.5 33.6) rotate(28) scale(0.93)" />
+        <use href="#lf" transform="translate(64.9 30.7) rotate(-50) scale(0.88)" />
+        <use href="#lf" transform="translate(80.2 26.9) rotate(23) scale(0.84)" />
+        <use href="#lf" transform="translate(95.6 22.5) rotate(-56) scale(0.79)" />
+        <use href="#lf" transform="translate(111.0 17.2) rotate(18) scale(0.75)" />
+        <use href="#lf" transform="translate(134.0 8.0) rotate(-24) scale(0.63)" />
+      </g>
+      <g id="branchL">
+        <path d="M58 56Q14 50 10 10" fill="none" />
+        <use href="#lf" transform="translate(48.0 54.1) rotate(-126) scale(0.81)" />
+        <use href="#lf" transform="translate(38.5 50.9) rotate(-197) scale(0.78)" />
+        <use href="#lf" transform="translate(30.3 46.5) rotate(-107) scale(0.74)" />
+        <use href="#lf" transform="translate(23.1 40.6) rotate(-174) scale(0.70)" />
+        <use href="#lf" transform="translate(17.3 33.3) rotate(-82) scale(0.65)" />
+        <use href="#lf" transform="translate(13.2 24.6) rotate(-150) scale(0.61)" />
+        <use href="#lf" transform="translate(10.0 10.0) rotate(-96) scale(0.51)" />
+      </g>
+      <g id="flowerG">
+        <g style="fill:var(--paper)">
+          <path d="M0-2C-5-6-5-12 0-13C5-12 5-6 0-2Z" />
+          <path d="M0-2C-5-6-5-12 0-13C5-12 5-6 0-2Z" transform="rotate(72)" />
+          <path d="M0-2C-5-6-5-12 0-13C5-12 5-6 0-2Z" transform="rotate(144)" />
+          <path d="M0-2C-5-6-5-12 0-13C5-12 5-6 0-2Z" transform="rotate(216)" />
+          <path d="M0-2C-5-6-5-12 0-13C5-12 5-6 0-2Z" transform="rotate(288)" />
+        </g>
+        <circle r="2.6" style="fill:var(--sage)" stroke="none" />
+      </g>
+      <g id="ringsG" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="-6.5" cy="0" r="10.5" />
+        <circle cx="6.5" cy="0" r="10.5" />
+        <path d="M-6.5-14.5l2.5-3h-5z" fill="currentColor" stroke="none" />
+      </g>
+    </defs>
+    <symbol id="sprig" viewBox="0 0 140 44">
+      <g class="art"><use href="#sprigG" /></g>
+    </symbol>
+    <symbol id="laurel" viewBox="0 0 128 68">
+      <g class="art" transform="translate(4 4)">
+        <use href="#branchL" />
+        <use href="#branchL" transform="translate(120 0) scale(-1 1)" />
+      </g>
+      <use href="#ringsG" transform="translate(64 30)" style="color:var(--ink)" />
+    </symbol>
+    <symbol id="divider" viewBox="0 0 300 44">
+      <g class="art">
+        <use href="#sprigG" transform="translate(146 2) scale(-1 1)" />
+        <use href="#sprigG" transform="translate(154 2)" />
+      </g>
+      <g class="art" style="color:var(--ink)" transform="translate(150 34) scale(.7)"><use href="#flowerG" /></g>
+    </symbol>
+    <symbol id="flower" viewBox="-15 -15 30 30">
+      <g class="art"><use href="#flowerG" /></g>
+    </symbol>
+    <symbol id="rings" viewBox="-20 -20 40 40">
+      <use href="#ringsG" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+        <circle cx="12" cy="9.5" r="2.5" />
+      </g>
+    </symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3.5" y="5" width="17" height="15" rx="2" />
+        <path d="M3.5 10h17M8 3v4M16 3v4M12 13.5v3M10.5 15h3" />
+      </g>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5z" />
+        <path d="M9 10.5h6M9 13.5h4" />
+      </g>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 21s-8-4.9-8-10.6A4.6 4.6 0 0 1 12 7.6a4.6 4.6 0 0 1 8 2.8C20 16.1 12 21 12 21z" />
+    </symbol>
+    <symbol id="i-music" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18V6l10-2v12" />
+        <circle cx="6.5" cy="18" r="2.5" />
+        <circle cx="16.5" cy="16" r="2.5" />
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="gate" id="gate">
+    <svg class="g-sprig s1" viewBox="0 0 140 44" aria-hidden="true"><use href="#sprig" /></svg>
+    <svg class="g-sprig s2" viewBox="0 0 140 44" aria-hidden="true"><use href="#sprig" /></svg>
+    <p class="to" id="to" hidden></p>
+    <p class="g-kicker" id="gKicker"></p>
+    <button class="doorbtn" id="openBtn" type="button" aria-label="افتح الدعوة">
+      <span class="frame f2"></span>
+      <span class="frame"></span>
+      <span class="doorway">
+        <svg class="glow" viewBox="0 0 128 68" aria-hidden="true"><use href="#laurel" /></svg>
+        <span class="door dl"></span>
+        <span class="door dr"></span>
+      </span>
+      <span class="mono" id="mono"></span>
+      <span class="sill"></span>
+    </button>
+    <p class="g-names" id="gNames"></p>
+    <p class="g-hint">اضغط لفتح الدعوة</p>
+  </div>
+
+  <main class="wrap">
+    <article class="card">
+      <header>
+        <svg class="laurel rv" viewBox="0 0 128 68" aria-hidden="true"><use href="#laurel" /></svg>
+        <p class="kicker rv" id="kicker" style="--i:1"></p>
+        <p class="dua rv" id="dua" style="--i:2"></p>
+      </header>
+
+      <p class="families rv" id="families" style="--i:3"></p>
+      <p class="lead rv" id="lead1" style="--i:4"></p>
+      <div class="hosts rv" id="hosts" style="--i:5"></div>
+      <p class="lead rv" id="lead2" style="--i:6"></p>
+
+      <section class="couple rv" aria-label="العروسان" style="--i:7">
+        <h1 class="name" id="gName"></h1>
+        <svg class="rings" aria-hidden="true"><use href="#rings" /></svg>
+        <p class="name" id="bName"></p>
+      </section>
+      <p class="en rv" id="en" lang="en" style="--i:8"></p>
+      <p class="will rv" style="--i:9">وذلك بمشيئة الله تعالى</p>
+
+      <svg class="divider" viewBox="0 0 300 44" aria-hidden="true"><use href="#divider" /></svg>
+
+      <p class="kicker" style="margin-bottom:14px">الموعد والمكان</p>
+      <div id="events"></div>
+
+      <p class="c-label" id="cLabel"></p>
+      <div class="count" id="count">
+        <div><b id="cD">٠</b><span>يوم</span></div>
+        <div><b id="cH">٠٠</b><span>ساعة</span></div>
+        <div><b id="cM">٠٠</b><span>دقيقة</span></div>
+        <div><b id="cS">٠٠</b><span>ثانية</span></div>
+      </div>
+      <p class="count-msg" id="countMsg" hidden></p>
+
+      <div class="actions">
+        <button class="btn primary" id="rsvpBtn" type="button" aria-expanded="false" aria-controls="rsvp"><svg
+            aria-hidden="true">
+            <use href="#i-heart" />
+          </svg>هحضر إن شاء الله</button>
+        <div class="rsvp" id="rsvp" hidden>
+          <label for="guestName">اسمك</label>
+          <input id="guestName" type="text" autocomplete="name" placeholder="اكتب اسمك" maxlength="60">
+          <div class="step"><span>عدد الحضور</span>
+            <div class="stepper"><button type="button" id="minus" aria-label="أقل">−</button><output
+                id="cnt">١</output><button type="button" id="plus" aria-label="أكتر">+</button></div>
+          </div>
+          <a class="btn primary" id="rsvpGo" href="#" target="_blank" rel="noopener">تأكيد الحضور</a>
+        </div>
+        <div class="thanks" id="thanks" hidden>
+          <p id="thanksText"></p><button type="button" class="link" id="undo">تعديل الرد</button>
+        </div>
+        <a class="btn" id="shareBtn" target="_blank" rel="noopener"><svg aria-hidden="true">
+            <use href="#i-chat" />
+          </svg>شارك الدعوة على واتساب</a>
+        <a class="ics" id="icsBtn" download="invitation.ics">عندك آيفون؟ ضيف الميعاد لتقويم الموبايل</a>
+      </div>
+
+      <svg class="divider" viewBox="0 0 300 44" aria-hidden="true"><use href="#divider" /></svg>
+
+      <p class="closing" id="closing"></p>
+      <p class="closing-en" id="closingEn" lang="en"></p>
+      <p class="sign" id="sign" hidden></p>
+
+      <div id="giftWrap" hidden>
+        <svg class="divider" viewBox="0 0 300 44" aria-hidden="true"><use href="#divider" /></svg>
+        <section class="gift" aria-labelledby="giftH">
+          <h2 class="gift-h" id="giftH">إهداء خاص</h2>
+          <p class="gift-t" id="giftText"></p>
+          <p class="gift-from" id="giftFrom"></p>
+        </section>
+      </div>
+
+      <svg class="corner k1" viewBox="0 0 140 44" aria-hidden="true"><use href="#sprig" /></svg>
+      <svg class="corner k2" viewBox="0 0 140 44" aria-hidden="true"><use href="#sprig" /></svg>
+      <svg class="bloom" aria-hidden="true"><use href="#flower" /></svg>
+    </article>
+  </main>
+
+  <button class="music" id="music" type="button" hidden aria-label="الموسيقى"><svg aria-hidden="true">
+      <use href="#i-music" />
+    </svg></button>
+  <audio id="audio" loop preload="none"></audio>
+
+  <script>
+    {
+      /* ======================== CONFIG — بيانات الدعوة ========================
+         غيّر القيم دي بس، والصفحة كلها هتتظبط لوحدها.
+         - hosts: أصحاب الدعوة (title فوق الاسم بخط صغير).
+         - events: كل مناسبة. لو مناسبة واحدة، العنوان بتاعها مش بيظهر.
+             date   = الميعاد بتوقيت مصر (الشتا +02:00 ، الصيف +03:00)، بيستخدم للعداد والتقويم.
+             hours  = مدة الحفلة بالساعات.
+             when   = النص اللي بيظهر للضيوف.
+             mapUrl = لينك المكان من جوجل ماب.
+         - rsvpWhatsApp: رقم واتساب اللي هيستقبل تأكيد الحضور، بكود الدولة ومن غير + (زي 2010xxxxxxxx).
+                         لو فاضي، زرار "هحضر" بيشكر الضيف بس.
+         - siteUrl: لينك الموقع بعد الرفع (بيتبعت مع زرار المشاركة). لو فاضي، بياخد لينك الصفحة نفسها.
+         - musicUrl: ملف موسيقى جنب الصفحة (زي "Hatgawez.mp3"). لو فاضي، زرار الموسيقى بيختفي.
+         - dedication: إهداء خاص في آخر الدعوة. لو text فاضي، الإهداء بيختفي.
+         - لينك باسم كل ضيف: ضيف  ?to=اسم_الضيف  في آخر اللينك
+      ========================================================================= */
+      const CONFIG = {
+        label: "دعوة زفاف",
+        dua: "بارك الله لهما وبارك عليهما وجمع بينهما في خير",
+        families: "أفراح عائلات عبدالعال والنويهي",
+        lead: "بكل حب ومودة يتشرف بدعوتكم",
+        hosts: [
+          { title: "المرحوم الأستاذ", name: "عزوز عبدالعاطي عبدالعال" },
+          { title: "الأستاذ", name: "عصام عبدالوهاب النويهي" }
+        ],
+        lead2: "لحضور حفل زفاف أبنائهم",
+        groom: { name: "عبد الملك", en: "Abdelmalek" },
+        bride: { name: "رشا", en: "Rasha" },
+        rsvpFor: "فرح",
+        events: [
+          {
+            title: "حفل الزفاف",
+            date: "2026-12-18T19:00:00+02:00",
+            hours: 4,
+            when: "من الساعة ٧ مساءً حتى ١١ مساءً",
+            place: "قاعة جاردينيا",
+            address: "بنها، بعد كوبري الفحص",
+            mapUrl: "https://www.google.com/maps/search/?api=1&query=Gardenia%20Banha&query_place_id=ChIJR9ENdgDf9xQRjwAkCcBKA1Y"
+          }
+        ],
+        timeZone: "Africa/Cairo",
+        rsvpWhatsApp: "201099806421",
+        siteUrl: "",
+        musicUrl: "",
+        closing: "بحضوركم تكتمل أفراحنا",
+        closingEn: "Your presence completes our joy",
+        sign: "",
+        dedication: { text: "", from: "" }
+      };
+      /* ===================================================================== */
+
+      const $ = id => document.getElementById(id);
+      const enc = encodeURIComponent;
+      const tz = CONFIG.timeZone;
+      const N = new Intl.NumberFormat('ar-EG', { useGrouping: false });
+      const N2 = new Intl.NumberFormat('ar-EG', { minimumIntegerDigits: 2, useGrouping: false });
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const G = CONFIG.groom.name.trim(), B = CONFIG.bride.name.trim();
+      const couple = `${G} و${B}`;
+      const fmt = (d, o) => new Intl.DateTimeFormat('ar-EG', { timeZone: tz, ...o }).format(d);
+      const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x; };
+      const icon = id => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('aria-hidden', 'true'); s.innerHTML = `<use href="#${id}"/>`; return s; };
+      const z = d => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+      const setText = (id, t) => { $(id).textContent = t || ''; $(id).hidden = !t; };
+
+      /* ---- text ---- */
+      document.title = `${CONFIG.label} ${couple}`;
+      $('gKicker').textContent = CONFIG.label;
+      $('gNames').textContent = couple;
+      $('mono').textContent = `${G[0]} ${B[0]}`;
+      $('kicker').textContent = CONFIG.label;
+      setText('dua', CONFIG.dua);
+      setText('families', CONFIG.families);
+      setText('lead1', CONFIG.lead);
+      setText('lead2', CONFIG.lead2);
+      const hosts = $('hosts');
+      (CONFIG.hosts || []).forEach((h, i) => {
+        if (i) hosts.append(el('span', 'and', 'و'));
+        const d = el('div');
+        if (h.title) d.append(el('small', '', h.title));
+        d.append(el('b', '', h.name));
+        hosts.append(d);
+      });
+      if (!(CONFIG.hosts || []).length) hosts.hidden = true;
+      $('gName').textContent = G;
+      $('bName').textContent = B;
+      if (CONFIG.groom.en && CONFIG.bride.en) $('en').textContent = `${CONFIG.groom.en} & ${CONFIG.bride.en}`;
+      else $('en').hidden = true;
+      setText('closing', CONFIG.closing);
+      setText('closingEn', CONFIG.closingEn);
+      setText('sign', CONFIG.sign);
+      if (CONFIG.dedication && CONFIG.dedication.text) {
+        $('giftText').textContent = CONFIG.dedication.text;
+        $('giftFrom').textContent = CONFIG.dedication.from || '';
+        $('giftWrap').hidden = false;
+      }
+
+      /* ---- date & place ---- */
+      const EV = CONFIG.events.map(e => {
+        const start = new Date(e.date);
+        const end = new Date(start.getTime() + (e.hours || 3) * 36e5);
+        const where = [e.place, e.address].filter(Boolean).join('، ');
+        const day = `${fmt(start, { weekday: 'long' })} ${fmt(start, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+        return { ...e, start, end, where, day };
+      });
+      const evBox = $('events');
+      EV.forEach(e => {
+        const box = el('div', 'ev');
+        if (EV.length > 1) box.append(el('h2', 'ev-title', e.title));
+        const dt = el('div', 'dt');
+        dt.append(el('span', '', fmt(e.start, { weekday: 'long' })), el('b', '', fmt(e.start, { day: 'numeric' })),
+          el('span', '', fmt(e.start, { month: 'long', year: 'numeric' })));
+        box.append(dt);
+        if (e.when) box.append(el('p', 'time', e.when));
+        if (e.place) box.append(el('p', 'place', e.place));
+        if (e.address) box.append(el('p', 'addr', e.address));
+        const act = el('div', 'ev-act');
+        const mapHref = e.mapUrl || (e.where ? 'https://www.google.com/maps/search/?api=1&query=' + enc(e.where) : '');
+        if (mapHref) {
+          const a = el('a', 'btn'); a.href = mapHref; a.target = '_blank'; a.rel = 'noopener';
+          a.append(icon('i-pin'), 'اللوكيشن'); act.append(a);
+        }
+        const c = el('a', 'btn'); c.target = '_blank'; c.rel = 'noopener';
+        c.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + enc(`${e.title} ${couple}`) +
+          '&dates=' + z(e.start) + '/' + z(e.end) + '&details=' + enc(e.when + (mapHref ? '\n' + mapHref : '')) + (e.where ? '&location=' + enc(e.where) : '');
+        c.append(icon('i-cal'), 'أضف للتقويم'); act.append(c);
+        box.append(act);
+        evBox.append(box);
+      });
+
+      /* ---- countdown to the next event ---- */
+      const cells = ['cD', 'cH', 'cM', 'cS'].map($);
+      let timer = 0;
+      const tick = () => {
+        const now = Date.now();
+        const nx = EV.find(e => now < e.end.getTime());
+        const msg = $('countMsg');
+        if (nx && now < nx.start.getTime()) {
+          const s = Math.floor((nx.start.getTime() - now) / 1000);
+          [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60]
+            .forEach((v, i) => { cells[i].textContent = i ? N2.format(v) : N.format(v); });
+          $('cLabel').textContent = EV.length > 1 ? `باقي على ${nx.title}` : 'باقي على الفرح';
+          $('cLabel').hidden = $('count').hidden = false;
+          msg.hidden = true;
+          return;
+        }
+        $('cLabel').hidden = $('count').hidden = true;
+        msg.hidden = false;
+        if (nx) { msg.textContent = `${nx.title} بدأ… في انتظاركم`; return; }
+        msg.textContent = 'تمّ بحمد الله، بارك الله لهما وبارك عليهما وجمع بينهما في خير';
+        clearInterval(timer);
+      };
+      tick();
+      if (EV.some(e => Date.now() < e.end.getTime())) timer = setInterval(tick, 1000);
+
+      /* ---- share & calendar file ---- */
+      const here = location.href.split(/[?#]/)[0];
+      const pageUrl = CONFIG.siteUrl || (/^https?:/.test(here) ? here : '');
+      const shareText = [
+        `${CONFIG.label} ${couple} ♥`,
+        '',
+        ...EV.flatMap(e => [
+          `• ${EV.length > 1 ? e.title + ': ' : ''}${e.day}`,
+          e.when ? `• ${e.when}` : '',
+          e.where ? `• ${e.where}` : '',
+          e.mapUrl ? `• اللوكيشن: ${e.mapUrl}` : ''
+        ].filter(Boolean)),
+        '',
+        pageUrl
+      ].join('\n').trim();
+      $('shareBtn').href = 'https://wa.me/?text=' + enc(shareText);
+      const icsEsc = s => s.replace(/([,;\\])/g, '\\$1');
+      const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//wedding-invite//AR',
+        ...EV.flatMap(e => ['BEGIN:VEVENT', 'UID:' + e.start.getTime() + '@wedding-invite', 'DTSTAMP:' + z(new Date()),
+          'DTSTART:' + z(e.start), 'DTEND:' + z(e.end), 'SUMMARY:' + icsEsc(`${e.title} ${couple}`),
+          'DESCRIPTION:' + icsEsc(e.when || ''), 'LOCATION:' + icsEsc(e.where || ''), 'END:VEVENT']),
+        'END:VCALENDAR'].join('\r\n');
+      $('icsBtn').href = 'data:text/calendar;charset=utf-8,' + enc(ics);
+      if (window.self !== window.top) $('icsBtn').hidden = true;     // جوه معاينة/iframe التحميل مش مسموح
+
+      /* ---- RSVP ---- */
+      const KEY = 'rsvp:' + EV[0].date + ':' + G;
+      const phone = (CONFIG.rsvpWhatsApp || '').replace(/\D/g, '');
+      const guest = $('guestName'), go = $('rsvpGo'), panel = $('rsvp'), rBtn = $('rsvpBtn'), thanks = $('thanks');
+      let n = 1;
+      go.textContent = phone ? 'أكّد على واتساب' : 'تأكيد الحضور';
+      const sync = () => {
+        $('cnt').textContent = N.format(n);
+        const msg = `السلام عليكم، أنا ${guest.value.trim() || '…'}، وهحضر إن شاء الله ${CONFIG.rsvpFor} ${couple}${n > 1 ? ` (${N.format(n)} أفراد)` : ''} ♥`;
+        go.href = phone ? `https://wa.me/${phone}?text=${enc(msg)}` : '#';
+      };
+      const shower = () => {
+        if (reduce) return;
+        for (let i = 0; i < 16; i++) {
+          const h = el('span', 'fx');
+          h.innerHTML = '<svg viewBox="-2 -8 20 16"><use href="#lf" class="art" style="fill:currentColor"/></svg>';
+          h.style.left = (5 + Math.random() * 90) + '%';
+          h.style.setProperty('--dx', (Math.random() * 120 - 60) + 'px');
+          h.style.setProperty('--r', (Math.random() * 540 - 270) + 'deg');
+          h.style.animationDelay = (i * 70) + 'ms';
+          document.body.append(h);
+          setTimeout(() => h.remove(), 3600);
+        }
+      };
+      const done = (name, fx) => {
+        panel.hidden = true;
+        rBtn.hidden = true;
+        thanks.hidden = false;
+        $('thanksText').textContent = `شكرًا يا ${name}، مستنيينك إن شاء الله ♥`;
+        try { localStorage.setItem(KEY, JSON.stringify({ name, n })); } catch (e) { }
+        if (fx) shower();
+      };
+      rBtn.addEventListener('click', () => {
+        panel.hidden = !panel.hidden;
+        rBtn.setAttribute('aria-expanded', String(!panel.hidden));
+        if (!panel.hidden) guest.focus();
+      });
+      $('minus').addEventListener('click', () => { n = Math.max(1, n - 1); sync(); });
+      $('plus').addEventListener('click', () => { n = Math.min(20, n + 1); sync(); });
+      guest.addEventListener('input', () => { guest.classList.remove('err'); sync(); });
+      guest.addEventListener('keydown', e => { if (e.key === 'Enter') go.click(); });
+      go.addEventListener('click', e => {
+        const name = guest.value.trim();
+        if (!name) { e.preventDefault(); guest.classList.add('err'); guest.focus(); return; }
+        if (!phone) e.preventDefault();
+        setTimeout(() => done(name, true), 50);
+      });
+      $('undo').addEventListener('click', () => {
+        thanks.hidden = true;
+        rBtn.hidden = false;
+        panel.hidden = false;
+        guest.focus();
+        try { localStorage.removeItem(KEY); } catch (e) { }
+      });
+      const to = new URLSearchParams(location.search).get('to');
+      if (to) { $('to').textContent = 'إلى: ' + to; $('to').hidden = false; guest.value = to; }
+      try {
+        const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+        if (saved && saved.name) { n = saved.n || 1; guest.value = saved.name; done(saved.name, false); }
+      } catch (e) { }
+      sync();
+
+      /* ---- music ---- */
+      const audio = $('audio'), mBtn = $('music');
+      const play = () => audio.play().then(() => mBtn.classList.add('on')).catch(() => { });
+      if (CONFIG.musicUrl) {
+        audio.src = CONFIG.musicUrl;
+        mBtn.hidden = false;
+        mBtn.addEventListener('click', () => {
+          if (audio.paused) play();
+          else { audio.pause(); mBtn.classList.remove('on'); }
+        });
+      }
+
+      /* ---- open the doors ---- */
+      const gate = $('gate');
+      if (!reduce) document.body.classList.add('anim');
+      const finish = () => { gate.hidden = true; document.body.classList.remove('locked'); document.body.classList.add('in'); };
+      const open = () => {
+        if (gate.dataset.busy) return;
+        gate.dataset.busy = '1';
+        if (CONFIG.musicUrl) play();
+        if (reduce) { finish(); return; }
+        gate.classList.add('open');
+        setTimeout(() => gate.classList.add('out'), 1250);
+        setTimeout(finish, 1900);
+      };
+      gate.addEventListener('click', open);
+    }
+  </script>
+</body>
+
+</html>
